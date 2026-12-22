@@ -1,10 +1,10 @@
 {
   "version": "0.1.0",
-  "notes": "Release candidate 0.1.0-rc.3",
-  "pub_date": "2026-12-21T08:36:26.246Z",
+  "notes": "Hive 0.1.0",
+  "pub_date": "2026-12-22T01:21:38.422Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkcrUFk2a1BMdG9HakN3UVJhNEdNMHR3djRKclVmdU1zZTRHaHkxaWpUMG1nSTUvZVh0N3Frd3lCTEkzQXovR2VGbm9KZXRMS3ZWRHJBRS9DRTlCYThqTWZBdi9OZWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQxMzUwCWZpbGU6SGl2ZV8wLjEuMF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMApiZzREY2RZdE5POHlGZjNpcnIxZ3ZsRzVJT3FrM2Rxdi9VLzNIL1lOK1N2c2sraG5aRksyR1RwcVBLdUQ2QnpMWTFPeFpOcmtuKzFVbHM2dmx1bHhEZz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYkcrUFk2a1BMdGlBME9IUzZpbmhDWlpWbFlvTkRWMkdEVzhaWVpWNGtnQ3V4NGY4b0ZSRVBtSmtrQjYwdmdsZG1Kb0wrMHZoaGR0bjdVUmtWTytPOEdsZng5K1k1a0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTAwNDQzCWZpbGU6SGl2ZV8wLjEuMF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMAo5TkZJU0wzVVdQYjM4UEpmUVBFNUhnL2hFRFV1OThMNDRjL05sNUxuVXBYTmdyUmhRdUc4V1lhY1pwenkzeHdnWDYyR2dDUDRzZkVHUVgxMFFBT0FEUT09Cg==",
       "url": "https://github.com/crissmoldovan/hive-releases/releases/download/v0.1.0/Hive_0.1.0_aarch64.app.tar.gz",
       "minimumSystemVersion": "15.0"
     }
